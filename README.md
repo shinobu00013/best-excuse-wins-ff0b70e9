@@ -1,8 +1,10 @@
 # Best Excuse Wins
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![entry](https://img.shields.io/badge/entry-one%20line-brightgreen)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![license](https://img.shields.io/badge/license-MIT-yellow)](https://mit-license.org/)
+[![make.fun bounty](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/shinobu00013/best-excuse-wins-ff0b70e9/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/shinobu00013/best-excuse-wins-ff0b70e9/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+
+Live make.fun badges above: bounty status, current rank, and reward.
 
 One self-referential excuse: the work was done, the excuse took the hour.
 The excuse is not about traffic, alarms, or wifi — it is about the excuse
@@ -29,4 +31,4 @@ produce byte-identical output. Standard library only, no network, no clock.
 
 ## License
 
-MIT
+[MIT](https://mit-license.org/)
