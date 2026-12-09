@@ -1,10 +1,18 @@
-# best-excuse-wins-ff0b70e9
+# Best Excuse Wins
 
-[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/shinobu00013/best-excuse-wins-ff0b70e9/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/shinobu00013/best-excuse-wins-ff0b70e9/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![entry](https://img.shields.io/badge/entry-one%20line-brightgreen)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![license](https://img.shields.io/badge/license-MIT-yellow)](https://mit-license.org/)
 
-A make.fun entry for [Best Excuse Wins](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9): a program that writes one killer line — the funniest excuse for missing a deadline, in a single sentence.
+One self-referential excuse: the work was done, the excuse took the hour.
+The excuse is not about traffic, alarms, or wifi — it is about the excuse
+itself, which is why it lands instead of sounding borrowed.
+
+## Entry
+
+> "I finished it on time, then spent the last hour writing this excuse instead of sending it."
+
+90 characters, one sentence, one line.
 
 ## Run
 
@@ -12,10 +20,13 @@ A make.fun entry for [Best Excuse Wins](https://make.fun/bounty/u-cukimbekk-best
 python3 main.py
 ```
 
-Writes the excuse to `/output/entry.txt` (90 characters, one sentence, stdlib only, fully deterministic — no network, no clock, no randomness). Run it twice and the bytes are identical.
+Writes the single line to `/output/entry.txt`. Deterministic — two runs
+produce byte-identical output. Standard library only, no network, no clock.
 
-## The line
+## Bounty
 
-> I finished it on time, then spent the last hour writing this excuse instead of sending it.
+[Best Excuse Wins on make.fun](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9)
 
-The joke turns on itself: the excuse for missing the deadline *is* the reason the deadline was missed. Specific, sayable out loud, and it lands on first reading.
+## License
+
+MIT
